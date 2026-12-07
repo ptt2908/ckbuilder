@@ -20,3 +20,6 @@ week-03/perun-ckb-contract/target/
 week-03/perun-ckb-contract/build/
 week-03/perun-ckb-contract/.git/
 
+# Local clones used by the Week 8 DOB/0 decoder demo
+week-08/dob0-decoder-demo/ckb-vm/
+week-08/dob0-decoder-demo/spore-dob-0/
