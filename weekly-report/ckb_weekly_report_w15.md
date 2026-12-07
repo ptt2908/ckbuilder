@@ -1,6 +1,6 @@
 # Week 15 Report - ReuseLoop Community Review Follow-up, Reproducible Builds and Safer Transaction Tracking
 
-**Reporting period:** 7 - 13 Dec 2026  
+**Reporting period:** 1 - 7 Dec 2026  
 **Participant:** Pham Tan Thinh  
 **Program:** CKB Builder Track
 

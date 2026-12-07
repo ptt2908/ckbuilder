@@ -1,6 +1,6 @@
 # Week 14 Report - ReuseLoop Artifact Provenance, Review Readiness and Testnet Re-verification
 
-**Reporting period:** 30 Nov - 6 Dec 2026  
+**Reporting period:** 23 Nov - 31 Nov 2026  
 **Participant:** Pham Tan Thinh  
 **Program:** CKB Builder Track
 
